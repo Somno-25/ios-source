@@ -8,8 +8,11 @@ on:
       - "index.html"
       - "icons/**"
   schedule:
-    # 每天刷新一次，捡起各 app 仓库的新版本（UTC）
-    - cron: "17 3 * * *"
+    # 兜底：每小时刷新一次（UTC）。各 app 发布后如果配置了通知，会立即触发，不用等到整点
+    - cron: "23 * * * *"
+  # app 仓库发布 Release 后发来的通知（需要对方配置访问令牌）
+  repository_dispatch:
+    types: [release-published]
   workflow_dispatch:
 
 permissions:
