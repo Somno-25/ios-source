@@ -1,0 +1,89 @@
+{
+  "name": "Somno 自签源",
+  "identifier": "com.somno25.source",
+  "sourceURL": "https://raw.githubusercontent.com/Somno-25/ios-source/main/source.json",
+  "iconURL": "https://raw.githubusercontent.com/Somno-25/ios-source/main/icons/beancard.png",
+  "apps": [
+    {
+      "name": "豆卡",
+      "bundleIdentifier": "top.chu3.beancard",
+      "developerName": "Somno",
+      "subtitle": "精品咖啡生熟豆库存、烘焙与热敏豆签",
+      "localizedDescription": "纯原生 SwiftUI 咖啡豆管理与豆卡工具，支持生熟豆管理、单品/拼配烘焙、云端识图与硕方热敏蓝牙直打。",
+      "iconURL": "https://raw.githubusercontent.com/Somno-25/ios-source/main/icons/beancard.png",
+      "tintColor": "1C1917",
+      "version": "1.1.0",
+      "versionDate": "2026-12-03T13:16:42Z",
+      "versionDescription": "豆卡原生 1.1.0 (build 35)",
+      "downloadURL": "https://github.com/Somno-25/beancard-native/releases/download/v1.1.0.35/BeanCard-v1.1.0.35-unsigned.ipa",
+      "size": 2105935,
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "35",
+          "date": "2026-12-03T13:16:42Z",
+          "localizedDescription": "豆卡原生 1.1.0 (build 35)",
+          "downloadURL": "https://github.com/Somno-25/beancard-native/releases/download/v1.1.0.35/BeanCard-v1.1.0.35-unsigned.ipa",
+          "size": 2105935
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "33",
+          "date": "2026-12-02T14:16:54Z",
+          "localizedDescription": "豆卡原生 1.0.0 (build 33)",
+          "downloadURL": "https://github.com/Somno-25/beancard-native/releases/download/v1.0.0.33/BeanCard-v1.0.0.33-unsigned.ipa",
+          "size": 1987457
+        },
+        {
+          "version": "0.9.0",
+          "buildVersion": "30",
+          "date": "2026-12-02T13:37:53Z",
+          "localizedDescription": "豆卡原生 0.9.0 (build 30)",
+          "downloadURL": "https://github.com/Somno-25/beancard-native/releases/download/v0.9.0.30/BeanCard-v0.9.0.30-unsigned.ipa",
+          "size": 1893578
+        },
+        {
+          "version": "0.8.0",
+          "buildVersion": "29",
+          "date": "2026-12-02T13:04:53Z",
+          "localizedDescription": "豆卡原生 0.8.0 (build 29)",
+          "downloadURL": "https://github.com/Somno-25/beancard-native/releases/download/v0.8.0.29/BeanCard-v0.8.0.29-unsigned.ipa",
+          "size": 1912620
+        },
+        {
+          "version": "0.7.2",
+          "buildVersion": "27",
+          "date": "2026-12-02T11:42:17Z",
+          "localizedDescription": "豆卡原生 0.7.2 (build 27)",
+          "downloadURL": "https://github.com/Somno-25/beancard-native/releases/download/v0.7.2.27/BeanCard-v0.7.2.27-unsigned.ipa",
+          "size": 1897881
+        }
+      ]
+    },
+    {
+      "name": "Brew Guide",
+      "bundleIdentifier": "com.brewguide.app",
+      "developerName": "Somno",
+      "subtitle": "冲煮辅助、豆仓管理与品鉴记录",
+      "localizedDescription": "一站式咖啡小工具，本 fork 在 1.7.6 上增加了热敏豆卡打印。",
+      "iconURL": "https://raw.githubusercontent.com/Somno-25/ios-source/main/icons/brew-guide.png",
+      "tintColor": "4CAF50",
+      "version": "1.7.6",
+      "versionDate": "2026-12-04T17:38:30Z",
+      "versionDescription": "Brew Guide 自签安装用未签名 IPA。包含从 Brew Guide 豆库生成的五款黑白豆卡（热敏豆签、大字、规格表、日期牌、批号牌），并可通过蓝牙连接硕方 T50、T56、T80 系列打印机直打。实际出纸效果以真机为准。",
+      "downloadURL": "https://github.com/Somno-25/brew-guide/releases/download/ios-v1.7.6.44/BrewGuide-ios-v1.7.6.44-unsigned.ipa",
+      "size": 6092451,
+      "versions": [
+        {
+          "version": "1.7.6",
+          "buildVersion": "44",
+          "date": "2026-12-04T17:38:30Z",
+          "localizedDescription": "Brew Guide 自签安装用未签名 IPA。包含从 Brew Guide 豆库生成的五款黑白豆卡（热敏豆签、大字、规格表、日期牌、批号牌），并可通过蓝牙连接硕方 T50、T56、T80 系列打印机直打。实际出纸效果以真机为准。",
+          "downloadURL": "https://github.com/Somno-25/brew-guide/releases/download/ios-v1.7.6.44/BrewGuide-ios-v1.7.6.44-unsigned.ipa",
+          "size": 6092451
+        }
+      ]
+    }
+  ],
+  "news": []
+}
