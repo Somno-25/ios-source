@@ -18,7 +18,7 @@ https://raw.githubusercontent.com/Somno-25/ios-source/main/source.json
 
 | App | 仓库 | 说明 |
 | --- | --- | --- |
-| 烘豆 | `Somno-25/eroast-ios` | E-Meter 烘豆机伴侣（只读） |
+| 烘豆 | `Somno-25/eroast-source`（只放安装包的公开仓库） | E-Meter 烘豆机伴侣（只读） |
 | 豆卡 | `Somno-25/beancard-native` | 咖啡豆管理与热敏豆卡 |
 | Brew Guide | `Somno-25/brew-guide` | 冲煮辅助与品鉴记录 |
 

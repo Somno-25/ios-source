@@ -4,13 +4,13 @@
   "apps": [
     {
       "id": "eroast",
-      "repo": "Somno-25/eroast-ios",
+      "repo": "Somno-25/eroast-source",
       "name": "烘豆",
       "bundleIdentifier": "com.somno25.eroast",
       "developerName": "Somno",
       "subtitle": "E-Meter 烘豆机伴侣",
       "localizedDescription": "通过低功耗蓝牙读取 E-Meter 烘豆机的温度、计时、火力和风力，实时显示并画成曲线。只读，不发送控制指令。",
-      "icon": "ERoast/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "icon": "icon.png",
       "tintColor": "8C5A2B",
       "keep": 5
     },
