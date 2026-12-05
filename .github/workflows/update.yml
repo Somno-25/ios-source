@@ -1,0 +1,48 @@
+name: update-source
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "source.json"
+      - "index.html"
+      - "icons/**"
+  schedule:
+    # 每天刷新一次，捡起各 app 仓库的新版本（UTC）
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-source
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: 生成软件源
+        env:
+          # 想收录私有仓库时，在仓库 Secrets 里添加一个有 read 权限的 PAT，名字为 SOURCE_PAT
+          GH_TOKEN: ${{ secrets.SOURCE_PAT || github.token }}
+        run: node scripts/build-source.mjs
+
+      - name: 有变化就提交
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "软件源没有变化"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "source: refresh $(date -u +%Y-%m-%d)"
+            git push
+          fi

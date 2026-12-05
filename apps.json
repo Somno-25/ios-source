@@ -1,0 +1,42 @@
+{
+  "name": "Somno 自签源",
+  "identifier": "com.somno25.source",
+  "apps": [
+    {
+      "id": "eroast",
+      "repo": "Somno-25/eroast-ios",
+      "name": "烘豆",
+      "bundleIdentifier": "com.somno25.eroast",
+      "developerName": "Somno",
+      "subtitle": "E-Meter 烘豆机伴侣",
+      "localizedDescription": "通过低功耗蓝牙读取 E-Meter 烘豆机的温度、计时、火力和风力，实时显示并画成曲线。只读，不发送控制指令。",
+      "icon": "ERoast/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "8C5A2B",
+      "keep": 5
+    },
+    {
+      "id": "beancard",
+      "repo": "Somno-25/beancard-native",
+      "name": "豆卡",
+      "bundleIdentifier": "top.chu3.beancard",
+      "developerName": "Somno",
+      "subtitle": "精品咖啡生熟豆库存、烘焙与热敏豆签",
+      "localizedDescription": "纯原生 SwiftUI 咖啡豆管理与豆卡工具，支持生熟豆管理、单品/拼配烘焙、云端识图与硕方热敏蓝牙直打。",
+      "icon": "BeanCard/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "1C1917",
+      "keep": 5
+    },
+    {
+      "id": "brew-guide",
+      "repo": "Somno-25/brew-guide",
+      "name": "Brew Guide",
+      "bundleIdentifier": "com.brewguide.app",
+      "developerName": "Somno",
+      "subtitle": "冲煮辅助、豆仓管理与品鉴记录",
+      "localizedDescription": "一站式咖啡小工具，本 fork 在 1.7.6 上增加了热敏豆卡打印。",
+      "icon": "public/images/icons/app/icon-512x512-opaque.png",
+      "tintColor": "4CAF50",
+      "keep": 3
+    }
+  ]
+}
