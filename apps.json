@@ -9,7 +9,7 @@
       "bundleIdentifier": "com.somno25.eroast",
       "developerName": "Somno",
       "subtitle": "E-Meter 烘豆机伴侣",
-      "localizedDescription": "通过低功耗蓝牙读取 E-Meter 烘豆机的温度、计时、火力和风力，实时显示并画成曲线。只读，不发送控制指令。",
+      "localizedDescription": "通过低功耗蓝牙读取 E-Meter 烘豆机的温度、计时、火力和风力，实时画成曲线，自动记录每一锅并可标记一爆、二爆，导出 Artisan .alog。可以导入 Artisan 曲线，让烘豆机按曲线跟随（默认只读取，需要在设置里允许发送指令）。",
       "icon": "ERoast/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "8C5A2B",
       "keep": 5
