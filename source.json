@@ -12,51 +12,51 @@
       "localizedDescription": "通过低功耗蓝牙读取 E-Meter 烘豆机的温度、计时、火力和风力，实时画成曲线，自动记录每一锅并可标记一爆、二爆，导出 Artisan .alog。可以导入 Artisan 曲线，让烘豆机按曲线跟随（默认只读取，需要在设置里允许发送指令）。",
       "iconURL": "https://raw.githubusercontent.com/Somno-25/ios-source/main/icons/eroast.png",
       "tintColor": "8C5A2B",
-      "version": "0.6.0",
-      "versionDate": "2026-12-06T18:26:01Z",
-      "versionDescription": "烘豆 0.6.0 (build 74)",
-      "downloadURL": "https://github.com/Somno-25/eroast-ios/releases/download/v0.6.0.74/ERoast-v0.6.0.74-unsigned.ipa",
-      "size": 736518,
+      "version": "0.7.7",
+      "versionDate": "2026-12-07T08:57:30Z",
+      "versionDescription": "烘豆 0.7.7 (build 86)",
+      "downloadURL": "https://github.com/Somno-25/eroast-ios/releases/download/v0.7.7.86/ERoast-v0.7.7.86-unsigned.ipa",
+      "size": 694921,
       "versions": [
         {
-          "version": "0.6.0",
-          "buildVersion": "74",
-          "date": "2026-12-06T18:26:01Z",
-          "localizedDescription": "烘豆 0.6.0 (build 74)",
-          "downloadURL": "https://github.com/Somno-25/eroast-ios/releases/download/v0.6.0.74/ERoast-v0.6.0.74-unsigned.ipa",
-          "size": 736518
+          "version": "0.7.7",
+          "buildVersion": "86",
+          "date": "2026-12-07T08:57:30Z",
+          "localizedDescription": "烘豆 0.7.7 (build 86)",
+          "downloadURL": "https://github.com/Somno-25/eroast-ios/releases/download/v0.7.7.86/ERoast-v0.7.7.86-unsigned.ipa",
+          "size": 694921
         },
         {
-          "version": "0.5.4",
-          "buildVersion": "73",
-          "date": "2026-12-06T18:17:13Z",
-          "localizedDescription": "烘豆 0.5.4 (build 73)",
-          "downloadURL": "https://github.com/Somno-25/eroast-ios/releases/download/v0.5.4.73/ERoast-v0.5.4.73-unsigned.ipa",
-          "size": 712759
+          "version": "0.7.6",
+          "buildVersion": "85",
+          "date": "2026-12-07T08:52:27Z",
+          "localizedDescription": "烘豆 0.7.6 (build 85)",
+          "downloadURL": "https://github.com/Somno-25/eroast-ios/releases/download/v0.7.6.85/ERoast-v0.7.6.85-unsigned.ipa",
+          "size": 689625
         },
         {
-          "version": "0.5.3",
-          "buildVersion": "72",
-          "date": "2026-12-06T16:39:42Z",
-          "localizedDescription": "烘豆 0.5.3 (build 72)",
-          "downloadURL": "https://github.com/Somno-25/eroast-ios/releases/download/v0.5.3.72/ERoast-v0.5.3.72-unsigned.ipa",
-          "size": 706826
+          "version": "0.7.5",
+          "buildVersion": "84",
+          "date": "2026-12-07T08:36:21Z",
+          "localizedDescription": "烘豆 0.7.5 (build 84)",
+          "downloadURL": "https://github.com/Somno-25/eroast-ios/releases/download/v0.7.5.84/ERoast-v0.7.5.84-unsigned.ipa",
+          "size": 681951
         },
         {
-          "version": "0.5.2",
-          "buildVersion": "71",
-          "date": "2026-12-06T16:27:38Z",
-          "localizedDescription": "烘豆 0.5.2 (build 71)",
-          "downloadURL": "https://github.com/Somno-25/eroast-ios/releases/download/v0.5.2.71/ERoast-v0.5.2.71-unsigned.ipa",
-          "size": 697575
+          "version": "0.7.4",
+          "buildVersion": "83",
+          "date": "2026-12-07T08:35:46Z",
+          "localizedDescription": "烘豆 0.7.4 (build 83)",
+          "downloadURL": "https://github.com/Somno-25/eroast-ios/releases/download/v0.7.4.83/ERoast-v0.7.4.83-unsigned.ipa",
+          "size": 682128
         },
         {
-          "version": "0.5.1",
-          "buildVersion": "70",
-          "date": "2026-12-06T16:13:49Z",
-          "localizedDescription": "烘豆 0.5.1 (build 70)",
-          "downloadURL": "https://github.com/Somno-25/eroast-ios/releases/download/v0.5.1.70/ERoast-v0.5.1.70-unsigned.ipa",
-          "size": 652390
+          "version": "0.7.3",
+          "buildVersion": "82",
+          "date": "2026-12-07T08:33:53Z",
+          "localizedDescription": "烘豆 0.7.3 (build 82)",
+          "downloadURL": "https://github.com/Somno-25/eroast-ios/releases/download/v0.7.3.82/ERoast-v0.7.3.82-unsigned.ipa",
+          "size": 680522
         }
       ]
     },
